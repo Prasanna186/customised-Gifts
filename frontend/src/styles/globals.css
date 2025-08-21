@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PictoGifts theme */
+:root{
+  --pg-maroon:#7b1e1e;
+  --pg-cream:#fff4e6;
+  --pg-maroon-600:#6a1a1a;
+  --pg-maroon-700:#5a1515;
+}
+body{ @apply bg-[var(--pg-cream)] text-gray-900; }
+.pg-btn{ @apply bg-[var(--pg-maroon)] text-white rounded-lg px-4 py-2 hover:bg-[var(--pg-maroon-600)] transition; }
+.pg-outline{ @apply border border-[var(--pg-maroon)] text-[var(--pg-maroon)] px-4 py-2 rounded-lg hover:bg-[var(--pg-maroon)] hover:text-white transition; }
+.pg-link{ @apply text-[var(--pg-maroon)] hover:underline; }
+.pg-card{ @apply bg-white rounded-xl shadow-sm hover:shadow-md transition; }
+.pg-chip{ @apply bg-[var(--pg-maroon)] text-white text-xs px-2 py-0.5 rounded; }

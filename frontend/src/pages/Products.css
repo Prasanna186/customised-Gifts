@@ -1,0 +1,12 @@
+.products-wrap { max-width:1200px; margin:0 auto; padding:32px 16px; color:#7A2D1E; }
+.products-wrap h1 { margin-bottom:16px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap:20px; }
+.card { background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,.06); overflow:hidden; display:flex; flex-direction:column; }
+.card img { width:100%; height:200px; object-fit:cover; cursor:pointer; }
+.info { padding:12px; display:flex; flex-direction:column; gap:8px; }
+.price { font-weight:800; }
+.actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+.btn { display:inline-flex; align-items:center; gap:6px; padding:8px 10px; border-radius:8px; border:1px solid #F3D2C1; cursor:pointer; background:#FFE7DD; color:#7A2D1E; font-weight:600; }
+.btn:hover { filter:brightness(.98); }
+.btn.outline { background:#fff; }
+.btn.primary { background:#7A2D1E; color:#fff; border-color:#7A2D1E; }

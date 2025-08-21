@@ -1,0 +1,5 @@
+.nav { background:#FFE7DD; border-bottom:1px solid #F3D2C1; }
+.nav-inner { max-width:1200px; margin:0 auto; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; }
+.brand { font-weight:800; color:#7A2D1E; text-decoration:none; font-size:1.2rem; }
+.links a { margin-left:16px; color:#7A2D1E; text-decoration:none; display:inline-flex; align-items:center; gap:6px; font-weight:600; }
+.links a.active { text-decoration:underline; }
